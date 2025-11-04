@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T16:57:58 IST" name="Default suite" finished-at="2025-11-04T16:58:22 IST" duration-ms="23704">
+    <groups>
+    </groups>
+    <test started-at="2025-11-04T16:57:58 IST" name="Default test" finished-at="2025-11-04T16:58:22 IST" duration-ms="23704">
+      <class name="Testcase.TC_001_RegisterLetsShop">
+        <test-method is-config="true" signature="precondition()[pri:0, instance:Testcase.TC_001_RegisterLetsShop@4e08711f]" started-at="2025-11-04T16:58:00 IST" name="precondition" finished-at="2025-11-04T16:58:08 IST" duration-ms="8416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="Tc_001(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Testcase.TC_001_RegisterLetsShop@4e08711f]" started-at="2025-11-04T16:58:08 IST" name="Tc_001" data-provider="setdata" finished-at="2025-11-04T16:58:22 IST" duration-ms="13420" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Dhineshkumar]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Srinivasan]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[dhineshkumara57@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[6374346789]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Sdet#2025qa5]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Sdet#2025qa5]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[dhineshkumara@gmail.com]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Sdet#2025qa5]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Thankyou for the order.] but found [THANKYOU FOR THE ORDER.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Thankyou for the order.] but found [THANKYOU FOR THE ORDER.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at Pages.PaymentPage.placeorder(PaymentPage.java:30)
+at Testcase.TC_001_RegisterLetsShop.Tc_001(TC_001_RegisterLetsShop.java:31)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Tc_001 -->
+        <test-method is-config="true" signature="postcondition()[pri:0, instance:Testcase.TC_001_RegisterLetsShop@4e08711f]" started-at="2025-11-04T16:58:22 IST" name="postcondition" finished-at="2025-11-04T16:58:22 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postcondition -->
+      </class> <!-- Testcase.TC_001_RegisterLetsShop -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
